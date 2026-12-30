@@ -1,0 +1,28 @@
+{
+  "server": "1.2.3.4:7000",
+  "token": "change-me-to-a-long-random-token",
+  "pool_size": 8,
+  "tcp": [
+    { "listen": ":10022", "target": "127.0.0.1:22" }
+  ],
+  "udp": [
+    { "listen": ":10053", "target": "127.0.0.1:53" }
+  ],
+  "http": [
+    { "host": "app.example.com", "target": "http://127.0.0.1:3000" },
+    {
+      "host": "secure.svc.example.com",
+      "target": "https://127.0.0.1:3443",
+      "tls_ca_file": "certs/secure.svc.example.com.crt",
+      "tls_server_name": "secure.svc.example.com"
+    },
+    {
+      "host": "selfsigned.svc.example.com",
+      "target": "https://127.0.0.1:3444",
+      "tls_insecure_skip_verify": true
+    }
+  ],
+  "https": [
+    { "host": "tls.example.com", "target": "127.0.0.1:8443" }
+  ]
+}

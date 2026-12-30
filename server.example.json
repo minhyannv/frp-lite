@@ -1,0 +1,14 @@
+{
+  "tunnel_addr": ":7000",
+  "http_addr": ":8080",
+  "https_addr": ":8443",
+  "clients": [
+    {
+      "id": "home",
+      "token": "change-me-to-a-long-random-token",
+      "allow_tcp_ports": ["10022", "20000-20010"],
+      "allow_udp_ports": ["10053", "30000-30010"],
+      "allow_hosts": ["app.example.com", "tls.example.com", "*.svc.example.com"]
+    }
+  ]
+}
